@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "CampusBite",
+    "slug": "campusbite",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF9F3"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.student.campusbite"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "CampusBite",
+      "shortName": "CampusBite",
+      "themeColor": "#E96732",
+      "backgroundColor": "#FFF9F3",
+      "display": "standalone",
+      "favicon": "./public/icons/icon-192.png"
+    }
+  }
+}
